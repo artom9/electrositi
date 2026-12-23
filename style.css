@@ -136,3 +136,51 @@ object-fit: cover;
 display: block;
 border-radius: 10px;
 }
+
+/* ============ МОБИЛЬНАЯ ВЕРСИЯ ============ */
+
+/* Плитки и колонки складываются в столбик */
+@media (max-width: 768px) {
+header, nav, section, footer {
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+/* Всё, что лежало рядом (карточки, колонки), встаёт друг под другом */
+.card, .product-card, .catalog-item, .service-card {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 0 16px 0;
+  box-sizing: border-box;
+}
+
+/* Контейнеры с несколькими колонками */
+.container, .row, .columns, .grid, .cards {
+  display: block !important;
+  width: 100% !important;
+}
+
+/* Текст читабельнее на телефоне */
+body { font-size: 16px; }
+h1 { font-size: 26px; }
+h2 { font-size: 22px; }
+
+/* Поля формы на всю ширину — удобно вводить */
+input, textarea, select, button {
+  width: 100% !important;
+  box-sizing: border-box;
+  font-size: 16px;
+  padding: 12px;
+}
+
+/* Большие картинки не вылезают за экран */
+img { max-width: 100%; height: auto; }
+
+/* Таблицы прокручиваются, а не ломают вёрстку */
+table {
+  display: block;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+}
+
